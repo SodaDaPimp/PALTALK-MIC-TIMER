@@ -9,12 +9,12 @@ A mic timer and admin helper for Paltalk chat rooms.
 
 | | |
 |---|---|
-| ![General settings](screenshots/general-settings.jpg) | ![Time & queue settings](screenshots/time-and-queue.jpg) |
-| ![Activity tab](screenshots/activity.jpg) | ![Speakers tab](screenshots/speakers.jpg) |
-| ![Soundboard tab](screenshots/soundboard.jpg) | ![!pair settings](screenshots/pair-settings.jpg) |
-| ![Time's up settings](screenshots/times-up-settings.jpg) | ![Admins settings](screenshots/admins-settings.jpg) |
-| ![Messages settings](screenshots/messages-settings.jpg) | ![Sounds settings](screenshots/sounds-settings.jpg) |
-| ![Commands settings](screenshots/commands-settings.jpg) | ![General settings](screenshots/general-settings-2.jpg) |
+| ![Screenshot](https://raw.githubusercontent.com/SodaDaPimp/PALTALK-MIC-TIMER/refs/heads/main/My%20Snapshot.jpg) | ![Screenshot](https://raw.githubusercontent.com/SodaDaPimp/PALTALK-MIC-TIMER/refs/heads/main/My%20Snapshot_1.jpg) |
+| ![Screenshot](https://raw.githubusercontent.com/SodaDaPimp/PALTALK-MIC-TIMER/refs/heads/main/My%20Snapshot_2.jpg) | ![Screenshot](https://raw.githubusercontent.com/SodaDaPimp/PALTALK-MIC-TIMER/refs/heads/main/My%20Snapshot_3.jpg) |
+| ![Screenshot](https://raw.githubusercontent.com/SodaDaPimp/PALTALK-MIC-TIMER/refs/heads/main/My%20Snapshot_4.jpg) | ![Screenshot](https://raw.githubusercontent.com/SodaDaPimp/PALTALK-MIC-TIMER/refs/heads/main/My%20Snapshot_5.jpg) |
+| ![Screenshot](https://raw.githubusercontent.com/SodaDaPimp/PALTALK-MIC-TIMER/refs/heads/main/My%20Snapshot_6.jpg) | ![Screenshot](https://raw.githubusercontent.com/SodaDaPimp/PALTALK-MIC-TIMER/refs/heads/main/My%20Snapshot_7.jpg) |
+| ![Screenshot](https://raw.githubusercontent.com/SodaDaPimp/PALTALK-MIC-TIMER/refs/heads/main/My%20Snapshot_8.jpg) | ![Screenshot](https://raw.githubusercontent.com/SodaDaPimp/PALTALK-MIC-TIMER/refs/heads/main/My%20Snapshot_9.jpg) |
+| ![Screenshot](https://raw.githubusercontent.com/SodaDaPimp/PALTALK-MIC-TIMER/refs/heads/main/My%20Snapshot_10.jpg) | ![Screenshot](https://raw.githubusercontent.com/SodaDaPimp/PALTALK-MIC-TIMER/refs/heads/main/My%20Snapshot_11.jpg) |
 
 CONTENTS
   What it does
