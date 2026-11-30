@@ -397,26 +397,9 @@ THE MAIN WINDOW
 
 The window has the same layout all the time: a banner at the
 top, a control strip with a guide line under it, the speakers on
-the left and six tabs on the right. The brick wall behind
-everything is only decoration.
+the left and six tabs on the right. 
 
-Top and left
 
-    Banner and poster          : The graffiti banner
-                                 ("Mainstream Politics Hot
-                                 Topics Debate Chat Central",
-                                 sprayed on a brick wall under a
-                                 strip of caution tape), and in
-                                 the top right a little animated
-                                 poster card. The built-in
-                                 poster is a waving American
-                                 flag that plays at its own
-                                 speed; an animated GIF of your
-                                 own does too. Click it to jump
-                                 to the next picture. You can
-                                 switch it off or use your own
-                                 picture (see "Using your own
-                                 picture" below).
     Room box, Refresh, Connect : Pick your Paltalk room and
                                  connect. The button becomes
                                  Disconnect while connected.
