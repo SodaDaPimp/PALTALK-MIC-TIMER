@@ -1,0 +1,166 @@
+PALTALK MIC TIMER 4.0 - ALL CHAT COMMANDS
+==============================================================
+
+These are typed directly in the Paltalk room's chat box. Each one (other
+than !dot/!undot/!rules) has its own "On" switch and its own "Admin only"
+switch on Settings > Commands, so you can turn any of them off or open
+them up to everyone in the room.
+
+Names with spaces or symbols in them can be missed by the fuzzy name
+matching. Mark a name off with @ to be sure it's read in full, e.g.
+!pair @Digital Gangster @Soda Da Pimp 180.
+
+
+THE CORE COMMANDS (always available, not on the Commands list)
+--------------------------------------------------------------
+
+!dot-nickname
+  An admin dots (restricts) the named person right now.
+  Example: !dot-BigMike
+
+!undot-nickname
+  An admin removes a dot from the named person right now.
+  Example: !undot-BigMike
+
+!rules
+  Posts your room rules. Open to anyone in the room, not just admins.
+  Empty by default - the room's rules text (Settings > Messages) must be
+  filled in or this does nothing.
+
+
+THE 22 EXTRA CHAT COMMANDS (Settings > Commands)
+--------------------------------------------------------------
+
+!cut name [reason]
+!cut 50
+  Dots whoever you name at once (no reason given), or posts the reason
+  and gives them 5 seconds to wrap up. "!cut 50" instead cuts the
+  CURRENT speaker's remaining time by that percent, right now.
+  Admin only by default.
+
+!pass name
+  The person currently speaking (or an admin) sends their turn straight
+  to someone else, who goes to the front of the line.
+  Open to everyone by default.
+
+!freeze
+!unfreeze
+  Pauses every running turn's clock - for applause, an announcement,
+  etc. !unfreeze starts it again from exactly where it left off.
+  Admin only by default.
+
+!boost 15
+!dock 15
+  Adds (!boost) or takes away (!dock) that many seconds from whoever is
+  on the mic right now, on the spot.
+  Admin only by default.
+
+!clock
+  Posts exactly how long is left for whoever is on the mic, or the
+  average turn length so far if nobody is talking.
+  Open to everyone by default.
+
+!mode debate|story|rapid|chill
+  Switches the mic time limit, final warning, and time-check interval
+  all at once, for every turn from then on. Four built-in presets.
+  Admin only by default.
+
+!grace 90
+  Sets how long the front of the queue may leave an empty mic before it
+  opens up to everyone else (the same setting as Settings > Time &
+  queue).
+  Admin only by default.
+
+!bump name
+  Moves somebody straight to #1 in the timer's own queue.
+  Admin only by default.
+
+!swap name1 name2
+  Swaps two people's places in the timer's own queue (does this in the
+  timer's own list only, not by clicking anything in Paltalk).
+  Admin only by default.
+
+!hold
+!back
+  Lets someone step out of the queue for a moment without losing their
+  spot, and get back to that exact place with !back.
+  Open to everyone by default.
+
+!snipe
+  A trusted regular (put them on the snipe list in Settings > Commands)
+  jumps to the front of the line once per connection, for a quick
+  30-second turn.
+  Open to everyone by default.
+
+!pair name1 name2 [sec]
+!unpair
+  Pairs two people up: they take the mic back and forth, each with
+  their OWN time limit (the number given, or the default from Settings
+  > Time & queue) instead of the room's usual mic limit. While a
+  pairing is active, anybody else who takes the mic is dotted at once -
+  only the two paired names may be on it. "!pair" with no names, or
+  "!unpair", clears the pairing. It also clears itself once both have
+  had a turn, unless !pairlock is on.
+  Example: !pair @Digital Gangster @Soda Da Pimp 180
+  Admin only by default.
+
+!pairme name [sec]
+!accept
+!decline
+  Anyone (not just admins) can ask to be paired with somebody else;
+  that person has to type !accept or !decline before the pairing
+  starts. Works exactly like !pair once accepted. The request expires
+  after about two minutes if nobody answers.
+  Example: !pairme @Digital Gangster 180
+  Open to everyone by default.
+
+!pairlock on|off
+  Normally a pairing ends by itself once both paired people have each
+  had one turn. Turning this on keeps the same two linked turn after
+  turn until !pair (with no names) or !unpair is used.
+  Admin only by default.
+
+!gong
+  5 different people typing !gong within 10 seconds of each other cuts
+  whoever is currently on the mic.
+  Open to everyone by default.
+
+!encore
+  3 different people typing !encore within 5 seconds of somebody being
+  dotted gives that person 60 extra seconds the next time they're back
+  on the mic.
+  Open to everyone by default.
+
+!vibe chill|hype|heated
+  Scales the mic time limit up (chill) or down (heated) from whatever
+  it was when !vibe was first used.
+  Open to everyone by default.
+
+!bet 45
+  Guess how many seconds the current speaker will hold the mic for;
+  whoever guessed closest is named when the speaker finishes.
+  Open to everyone by default.
+
+!auto-trim on|off
+  While on, automatically shortens every new turn by 20 seconds
+  whenever 8 or more people are waiting in line, and goes back to
+  normal once the line is short again.
+  Admin only by default.
+
+!cooldown name 5
+  Nobody named may take the mic again for that many minutes - they are
+  dotted at once if they try.
+  Admin only by default.
+
+!topic text [sec]
+  Pins a topic that gets posted with every new speaker, optionally with
+  its own time limit, until "!topic" (with nothing after it) clears it.
+  Admin only by default.
+
+!recap
+  Posts a summary: how many turns there have been, the average turn
+  length, who was cut the fastest, and who earned the most encores.
+  Open to everyone by default.
+
+
+Copyright SodaDaPimp 2026.
